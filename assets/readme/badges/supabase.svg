@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="173" height="34" viewBox="0 0 173 34" fill="none" role="img" aria-label="SUPABASE Edge AI">
+  <defs>
+    <linearGradient id="g571511" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.82"/>
+    </linearGradient>
+    <clipPath id="cg571511">
+      <rect x="0" y="0" width="173" height="34" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cg571511)">
+    <rect width="173" height="34" fill="#0b1128"/>
+    <rect x="109" y="0" width="64" height="34" fill="#2dd4bf" fill-opacity="0.16"/><line x1="109" y1="0" x2="109" y2="34" stroke="#2dd4bf" stroke-opacity="0.32" stroke-width="1"/><text x="141.0" y="21.0" text-anchor="middle" fill="#f1f5f9" font-family="'JetBrains Mono', ui-monospace, 'Segoe UI', monospace" font-size="11" font-weight="600">Edge AI</text>
+    <g transform="translate(12, 9.0) scale(0.6667)">
+      <ellipse cx="12" cy="6" rx="8" ry="3" stroke="#2dd4bf" stroke-width="2" fill="none"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6" stroke="#2dd4bf" stroke-width="2" fill="none"/>
+    </g>
+    <text x="36" y="21.0" fill="#e2e8f0" font-family="'Space Grotesk', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.45">SUPABASE</text>
+    <rect x="0.75" y="0.75" width="171.5" height="32.5" rx="9.5" stroke="url(#g571511)" stroke-width="1.3"/>
+  </g>
+</svg>
